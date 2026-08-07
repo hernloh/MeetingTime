@@ -1,0 +1,4 @@
+# Build artifacts — rebuild with ./build.sh
+MeetingTime.app/
+MeetingTime
+.DS_Store
